@@ -1,0 +1,114 @@
+.elementor-3 .elementor-element.elementor-element-b63bf56{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:64px;--padding-bottom:64px;--padding-left:20px;--padding-right:20px;}.elementor-3 .elementor-element.elementor-element-1b5b095{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:44px;--padding-left:0px;--padding-right:0px;}.elementor-3 .elementor-element.elementor-element-cb0b8e4{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-size:var( --e-global-typography-primary-font-size );font-weight:var( --e-global-typography-primary-font-weight );line-height:var( --e-global-typography-primary-line-height );color:var( --e-global-color-primary );}.elementor-3 .elementor-element.elementor-element-735b797 .elementor-heading-title{color:var( --e-global-color-secondary );}.elementor-3 .elementor-element.elementor-element-da6a259{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-size:var( --e-global-typography-text-font-size );font-weight:var( --e-global-typography-text-font-weight );line-height:var( --e-global-typography-text-line-height );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-3 .elementor-element.elementor-element-6818042 p{margin-block-end:0px;}.elementor-3 .elementor-element.elementor-element-2cfdb0f9{font-family:"Lexend", Sans-serif;font-size:16px;font-weight:300;line-height:24px;}body.elementor-page-3:not(.elementor-motion-effects-element-type-background), body.elementor-page-3 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:transparent;background-image:radial-gradient(at center center, #8784D61F 0%, #F7ECE029 100%);}:root{--page-title-display:none;}@media(min-width:768px){.elementor-3 .elementor-element.elementor-element-b63bf56{--content-width:1136px;}}@media(max-width:1024px){.elementor-3 .elementor-element.elementor-element-b63bf56{--padding-top:40px;--padding-bottom:40px;--padding-left:20px;--padding-right:20px;}.elementor-3 .elementor-element.elementor-element-1b5b095{--gap:0px 20px;--row-gap:0px;--column-gap:20px;}.elementor-widget-heading .elementor-heading-title{font-size:var( --e-global-typography-primary-font-size );line-height:var( --e-global-typography-primary-line-height );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );}.elementor-3 .elementor-element.elementor-element-2cfdb0f9{font-size:15px;line-height:20px;}}@media(max-width:767px){.elementor-3 .elementor-element.elementor-element-1b5b095{--gap:20px 0px;--row-gap:20px;--column-gap:0px;--padding-top:0px;--padding-bottom:30px;--padding-left:0px;--padding-right:0px;}.elementor-widget-heading .elementor-heading-title{font-size:var( --e-global-typography-primary-font-size );line-height:var( --e-global-typography-primary-line-height );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );}.elementor-3 .elementor-element.elementor-element-2cfdb0f9{font-size:14px;line-height:18px;}}/* Start custom CSS for text-editor, class: .elementor-element-2cfdb0f9 */.policy-info h3{
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.policy-info h4,h5,h6{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.policy-info .eael-data-table{
+    border: 1px solid #004539;
+}
+.policy-info th,td{
+    border: 1px solid #004539 !important;
+}
+.policy-info .eael-data-table thead tr th{
+    background: none;
+    color: #272541;
+    font-family: "Lexend", Sans-serif;
+    font-weight: 600;
+    padding: 24px;
+    font-size: 18px;
+    border-block-start: none !important;
+    border: 0 !important;
+    border-left: 1px solid #004539 !important;
+    line-height: 1.2;
+}
+.policy-info .eael-data-table thead tr th:first-child{
+    border-left: 0 !important;
+}
+.policy-info .eael-data-table tbody tr td{
+    background: none;
+    color: #004539;
+    font-weight: 300;
+    font-family: "Lexend", Sans-serif;
+    padding: 24px;
+    font-size: 16px;
+    border: 0 !important;
+    border-top: 1px solid #004539 !important;
+    border-left: 1px solid #004539 !important;
+    line-height: 1.2;
+}
+.policy-info .eael-data-table tbody tr td:first-child{
+    border-left: 0 !important;
+}
+@media screen and (max-width: 1024px){
+    .policy-info h3{
+        font-size: 18px;
+    }
+    .policy-info h4,h5,h6{
+        font-size: 18px;
+    }
+    .policy-info .eael-data-table thead tr th{
+        padding: 20px;
+        font-size: 15px;
+    }
+    .policy-info .eael-data-table tbody tr td{
+        padding: 20px;
+        font-size: 15px;
+    }
+}
+@media screen and (max-width: 767px){
+    .policy-info h3{
+        font-size: 16px;
+    }
+    .policy-info h4,h5,h6{
+        font-size: 16px;
+    }
+    .policy-info .eael-data-table{
+       border: 0;
+    }
+    .policy-info .eael-data-table thead{
+        border: none;
+        clip: rect(0 0 0 0);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+    }
+    .policy-info .eael-data-table tr{
+        border-bottom: 3px solid #004539;
+         border-right: 1px solid #004539;
+        display: block;
+        margin-bottom: .625em;
+    }
+    .policy-info .eael-data-table td{
+        border-bottom: 1px solid #004539;
+        display: block;
+        font-size: .8em;
+        text-align: center;
+    }
+    .policy-info .eael-data-table td:before{
+        content: attr(data-label);
+        float: left;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    .policy-info .eael-data-table td:last-child{
+        border-bottom: 0;
+    }
+    .policy-info .eael-data-table thead tr th{
+        padding: 20px;
+        font-size: 14px;
+    }
+    .policy-info .eael-data-table tbody tr td{
+        padding: 20px;
+        font-size: 14px;
+    }
+    .policy-info .eael-data-table tbody tr td:first-child{
+        border-left: 1px solid #004539 !important;
+    }
+}/* End custom CSS */

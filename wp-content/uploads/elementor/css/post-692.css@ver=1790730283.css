@@ -1,0 +1,33 @@
+.elementor-692 .elementor-element.elementor-element-d4acb37{--display:flex;--min-height:364px;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-692 .elementor-element.elementor-element-df4dae8{--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image{justify-content:flex-start;}.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image__figure{align-items:flex-start;}.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image a{display:flex;justify-content:flex-start;width:100%;max-width:100%;}.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image img{width:100%;max-width:100%;height:364px;object-fit:cover;border-radius:12px 12px 12px 12px;}.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image__caption{text-align:left;}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-size:var( --e-global-typography-accent-font-size );font-weight:var( --e-global-typography-accent-font-weight );}.elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button{background-color:#8784D600;fill:var( --e-global-color-08d83ac );color:var( --e-global-color-08d83ac );border-style:solid;border-width:1px 1px 1px 1px;border-color:var( --e-global-color-08d83ac );}.elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button:hover, .elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button:focus{background-color:var( --e-global-color-08d83ac );color:var( --e-global-color-secondary );}body:not(.rtl) .elementor-692 .elementor-element.elementor-element-aeb0fd0{left:16px;}body.rtl .elementor-692 .elementor-element.elementor-element-aeb0fd0{right:16px;}.elementor-692 .elementor-element.elementor-element-aeb0fd0{bottom:20px;}.elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button-content-wrapper{flex-direction:row;}.elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button .elementor-button-content-wrapper{gap:5px;}.elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button:hover svg, .elementor-692 .elementor-element.elementor-element-aeb0fd0 .elementor-button:focus svg{fill:var( --e-global-color-secondary );}.elementor-692 .elementor-element.elementor-element-eee87ce > .elementor-widget-container{margin:20px 0px 0px 0px;}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field__content{color:var( --e-global-color-secondary );font-family:"Lexend", Sans-serif;font-size:24px;font-weight:500;line-height:26px;text-align:left;}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field .jet-listing-dynamic-field__inline-wrap{width:auto;}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field .jet-listing-dynamic-field__content{width:auto;}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field{justify-content:flex-start;}.jet-listing-item.single-jet-engine.elementor-page-692 > .elementor{width:364px;margin-left:auto;margin-right:auto;}@media(min-width:768px){.elementor-692 .elementor-element.elementor-element-d4acb37{--width:100%;}.elementor-692 .elementor-element.elementor-element-df4dae8{--width:100%;}}@media(max-width:1024px){.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image img{height:350px;}.elementor-widget-button .elementor-button{font-size:var( --e-global-typography-accent-font-size );}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field__content{font-size:20px;line-height:22px;}}@media(max-width:767px){.elementor-692 .elementor-element.elementor-element-9b0e0c6 .jet-listing-dynamic-image img{height:320px;}.elementor-widget-button .elementor-button{font-size:var( --e-global-typography-accent-font-size );}.elementor-692 .elementor-element.elementor-element-eee87ce .jet-listing-dynamic-field__content{font-size:18px;line-height:20px;}}/* Start custom CSS for jet-listing-dynamic-image, class: .elementor-element-9b0e0c6 */.services-image{
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.services-image:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180.2deg, rgba(135, 132, 214, 0.2) 0.17%, rgba(135, 132, 214, 0.64) 99.83%);
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: all .4s ease;
+}/* End custom CSS */
+/* Start custom CSS for button, class: .elementor-element-aeb0fd0 */.services-button{
+    opacity: 0;
+    visibility: hidden;
+    transition: all .4s ease;
+}
+.services-button .elementor-button:hover .elementor-button-icon{
+    color: #8784D6;
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-d4acb37 */.services-item:hover .services-button{
+    opacity: 1;
+    visibility: visible;
+}
+.services-item:hover .services-image:before{
+    opacity: 1;
+    visibility: visible;
+}/* End custom CSS */
